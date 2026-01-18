@@ -1,0 +1,17 @@
+{
+  "system": "Synchron OS project A",
+  "acronym_def": "OS = Operating System",
+  "architecture": "Tiangan",
+  "github_org": "https://github.com/synchronorg",
+  "terms": {
+    "adminp": "The primary human administrator (dbugpro). Bound by BIBA protocols.",
+    "admins": "The primary AI orchestration administrator (synchron). Bound by BIBA protocols.",
+    "isolated_module": "A self-contained functional node (db{suffix}) that carries its own config and logic.",
+    "local_orchestration": "Management of module settings strictly within the module's own folder.",
+    "seed_immutability": "Suffix 0 is the unique, unchangeable baseline.",
+    "collision_avoidance": "Architectural principle ensuring no two modules modify the same root-level files.",
+    "bugsarefree": "The core protocol signature."
+  },
+  "version": "1.20",
+  "last_update": "2026-01-18T19:00:00Z"
+}

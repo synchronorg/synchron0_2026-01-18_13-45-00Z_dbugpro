@@ -1,0 +1,7 @@
+{
+  "name": "synchron0_2026-01-18_13-45-00Z_dbugpro",
+  "description": "Core kernel baseline. Decentralized architecture v0.2.6 active.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
